@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If this software contributes to your research, please cite it using the metadata below."
+title: "DeSCA-PyTorch: Reference Implementation of DeSCA"
+type: software
+version: 0.1.0
+date-released: 2026-07-22
+authors:
+  - name: shuzhenyang
+    email: shuzhenyang@csu.edu.cn
+keywords:
+  - multi-agent reinforcement learning
+  - credit assignment
+  - sequential policy update
+  - PyTorch

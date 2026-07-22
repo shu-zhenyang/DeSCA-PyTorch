@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "desca-pytorch"
+version = "0.1.0"
+description = "Reference PyTorch implementation of DeSCA for sequential dependent multi-agent decisions"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  {name = "shuzhenyang", email = "shuzhenyang@csu.edu.cn"},
+]
+dependencies = [
+  "numpy>=1.24",
+  "torch>=2.0",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+logging = ["tensorboard>=2.10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+desca = ["py.typed"]
